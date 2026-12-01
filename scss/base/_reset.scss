@@ -1,0 +1,12 @@
+@use '../utils' as u;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: u.$color-brand;
+}
